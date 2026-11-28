@@ -1,0 +1,3 @@
+f5da7fc453fcfef181d6ea4f2af0d437985a3cd54127918ddc1259d0c68fdd21  gendered_subjects_v6_public.csv (in the zip)
+d23db18c4c121fd73fd4f63aee3b00b6415bcea4d528d6ebba5e5ac75047fe5d  gazetteer_v7_public.xlsx
+55a01df47dcd37d9bf8d08384e494d97c552a5ca1de68a97b6e0013d0b9163c3  corrections_log_v6_public.csv

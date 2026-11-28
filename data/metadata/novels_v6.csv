@@ -1,0 +1,50 @@
+novel,language,author_gender,author,title,award,word_tokens,chapters_analysed,gendered_subjects
+f_2037huaxue,chinese,female,Chen Yilu 陈奕潞,2037化学笔记 (Chemical Notes of 2037),Galaxy Award finalist,118541,19,3770
+f_beijing,chinese,female,Hao Jingfang 郝景芳,北京折叠 (Folding Beijing),Galaxy Award finalist,11495,5,414
+f_laiziyuangu,chinese,female,Yu Xiangyun 于向昀,来自远古 (From Antiquity),"Galaxy Award 1999 (11th), third prize",9898,6,450
+f_mao,chinese,female,Ling Chen 凌晨,猫 (Cat),"Galaxy Award 1998 (10th), first prize",6888,10,90
+f_mijingzhixia,chinese,female,Chen Yilu 陈奕潞,秘境之匣 (The Box of the Secret Realm),Galaxy Award finalist,88082,15,2025
+f_qishibingchuan,chinese,female,Chen Yilu 陈奕潞,骑誓：冰川骑士的第十二条规则 (The Knight's Oath),Galaxy Award finalist,72035,17,1983
+f_tianming,chinese,female,Qian Lifang 钱莉芳,天命 (Heaven's Will),"Galaxy Award, special prize",77466,8,1942
+f_weiren,chinese,female,Chi Hui 迟卉,伪人2075·意识重组 (Pseudo-Human 2075),"Galaxy Award 2010 (22nd), readers' nomination, as 伪人算法",81269,12,2406
+f_weiwang,chinese,female,Teng Ping 藤萍,未亡日 (The Undying Day),Galaxy Award finalist,20338,10,674
+m_chuanye,chinese,male,Xie Yunning 谢云宁,穿越土星环 (Through the Rings of Saturn),"Galaxy Award 2021 (32nd), best novel",84431,20,2039
+m_jiqizhimen,chinese,male,Jiang Bo 江波,机器之门 (The Gate of Machines),"Galaxy Award 2018 (30th), best novel",114812,40,2706
+m_qifengzhicheng,chinese,male,Zhang Ran 张冉,"起风之城 (The City Where the Wind Rises), title novella","Galaxy Award 2013 (25th), best novella",21374,17,172
+m_renrendouai,chinese,male,Baoshu 宝树,人人都爱查尔斯 (Everybody Loves Charles),"Galaxy Award 2014 (26th), best novella",17691,12,506
+m_santi,chinese,male,Liu Cixin 刘慈欣,三体III：死神永生 (Death's End),"Galaxy Award 2010 (22nd), special prize",192758,46,3392
+m_shanyao,chinese,male,Chen Zijun 陈梓钧,闪耀 (Shine),"Galaxy Award 2016 (28th), best novella",18376,8,417
+m_yinhezhixin,chinese,male,Jiang Bo 江波,银河之心·逐影追光 (The Heart of the Galaxy: Chasing Light and Shadow),"Galaxy Award 2016 (28th), best novel",164824,37,5204
+m_yuwutongzai,chinese,male,Wang Jinkang 王晋康,与吾同在 (With Me),"Galaxy Award 2011 (23rd), special prize",151716,12,3700
+f_a_deso,english,female,Arkady Martine,A Desolation Called Peace,Hugo 2022,151442,20,6248
+f_a_memory,english,female,Arkady Martine,A Memory Called Empire,Hugo 2020,127613,22,5607
+f_all_clear_blackout,english,female,Connie Willis,Blackout,Hugo 2011 (with All Clear),191666,24,9605
+f_ancillary,english,female,Ann Leckie,Ancillary Justice,Hugo 2014,108310,23,2934
+f_jonathan,english,female,Susanna Clarke,Jonathan Strange & Mr Norrell,Hugo 2005,331567,3,13007
+f_network,english,female,Martha Wells,Network Effect,Hugo 2021,111050,20,1955
+f_paladin,english,female,Lois McMaster Bujold,Paladin of Souls,Hugo 2004,150160,28,5895
+f_the_calculating,english,female,Mary Robinette Kowal,The Calculating Stars,Hugo 2019,118129,39,2764
+f_the_stone,english,female,N. K. Jemisin,The Stone Sky,Hugo 2018,110978,15,3574
+m_enders,english,male,Orson Scott Card,Ender's Game,Hugo 1986,101135,15,4318
+m_foundations,english,male,Isaac Asimov,Foundation's Edge,Hugo 1983,135786,21,4209
+m_gateway,english,male,Frederik Pohl,Gateway,Hugo 1978,83860,31,1718
+m_hyperion,english,male,Dan Simmons,Hyperion,Hugo 1990,166108,6,4254
+m_neuromancer,english,male,William Gibson,Neuromancer,Hugo 1985,79196,24,3275
+m_rendezvous,english,male,Arthur C. Clarke,Rendezvous with Rama,Hugo 1974,69743,45,1921
+m_ringworld,english,male,Larry Niven,Ringworld,Hugo 1971,102855,24,3900
+m_to_your,english,male,Philip José Farmer,To Your Scattered Bodies Go,Hugo 1972,76171,30,3162
+f_le_gout,french,female,Catherine Dufour,Le Goût de l'immortalité,"Rosny-Aîné 2006, novel",84637,9,1881
+f_le_silence,french,female,Élisabeth Vonarburg,Le Silence de la cité,"Rosny-Aîné 1982, novel",91474,57,4132
+f_les_nuage,french,female,Estelle Faye,Les Nuages de Magellan,"Rosny-Aîné 2019, novel",74381,28,2790
+f_les_olympiades,french,female,Joëlle Wintrebert,Les Olympiades truquées,"Rosny-Aîné 1988, novel (shared)",42904,23,1278
+f_levangile,french,female,Ketty Steward,L'Évangile selon Myriam,"Rosny-Aîné 2022, novel",42681,8,1310
+f_lopera,french,female,Sylvie Lainé,L'Opéra de Shaya (story collection),"Rosny-Aîné 2015, short fiction (title story)",34876,30,1202
+f_pollen,french,female,Joëlle Wintrebert,Pollen,"Rosny-Aîné 2003, novel",76501,42,3197
+m_aqua,french,male,Jean-Marc Ligny,AquaTM,"Rosny-Aîné 2007, novel",232950,69,6268
+m_cent_mille,french,male,Pierre Stolze,Cent mille images,"Rosny-Aîné 1991, novel",79969,6,1301
+m_dechiffer,french,male,Jean-Claude Dunyach,Déchiffrer la trame (story collection),"Rosny-Aîné 1998, short fiction (title story)",34225,8,343
+m_le_champ,french,male,Jean-Pierre Hubert,Le Champ du rêveur,"Rosny-Aîné 1984, novel",56094,20,1453
+m_le_territoire,french,male,Michel Jeury,Le Territoire humain,"Rosny-Aîné 1980, novel",88358,31,2796
+m_les_pilleurs,french,male,Laurent Whale,Les Pilleurs d'âmes,"Rosny-Aîné 2011, novel",68934,27,952
+m_les_yeux,french,male,Michel Jeury,Les Yeux géants,"Rosny-Aîné 1981, novel",119215,4,2825
+m_tancrede,french,male,Ugo Bellagamba,Tancrède. Une uchronie,"Rosny-Aîné 2010, novel",79853,22,1180
