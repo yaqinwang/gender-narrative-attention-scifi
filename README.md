@@ -14,6 +14,7 @@ regenerated from the files here.
 | `data/public/corrections_log_v6_public.csv` | Every mention whose code changed during validation (3,649), with the source of the change |
 | `data/public/checksums.txt` | SHA-256 of the three files |
 | `data/metadata/novels_v6.csv` | Author, title, award, word tokens, chapters analysed and gendered subjects for each work (Supplementary Table S6) |
+| `supplementary/DSH_supplementary_tables_v6_r5.xlsx` | Supplementary Tables S1–S6 as submitted with the article |
 | `code/submission/reproduce_all.sh` | Runs the whole analysis in order |
 | `code/06_analysis/`, `code/v6/` | The analysis and figure scripts it calls |
 
@@ -55,6 +56,9 @@ below 1e-14 in some mention-level models); only the input file name and checksum
 | Example chapter against 1,000 shuffles (Section 3.3) | `code/v6/chapter_example_shuffles.py` | `results/v6_chapter_example/` |
 | Figure 5 | `code/v6/fig5_episode_survival.py` | `results/v6_fig5/` |
 | Supplementary Tables S1–S6 | `code/v6/build_supplement_r4.py` | `results/paper_v6/supplementary/` |
+
+The regenerated workbook carries the same values as `supplementary/DSH_supplementary_tables_v6_r5.xlsx`; the
+submitted copy differs only in its sheet notes (title, file references and wording).
 
 Some scripts carry internal version names (`v5_r2`, `r4`) from the development of the analysis; the data analysed
 here are version 6 throughout.
